@@ -1,0 +1,183 @@
+export const WPP = "5519991159865";
+export const wa = (msg: string) =>
+  `https://wa.me/${WPP}?text=${encodeURIComponent(msg)}`;
+
+export const services = [
+  {
+    slug: "aquecedor-a-gas",
+    title: "Aquecedor a Gás",
+    short: "Venda e especificação técnica de aquecedores premium.",
+    desc: "Indicação técnica do equipamento ideal para o seu perfil de consumo, com garantia estendida e instalação certificada.",
+    benefits: [
+      "Marcas premium (Rinnai, Bosch, Komeco, Rheem)",
+      "Dimensionamento exato para seu consumo",
+      "Garantia estendida do equipamento",
+      "Instalação imediata após aprovação",
+    ],
+    process: ["Diagnóstico do consumo", "Indicação técnica do modelo", "Aquisição com nota fiscal", "Instalação certificada"],
+    msg: "Olá, gostaria de solicitar um orçamento para aquecedor a gás.",
+  },
+  {
+    slug: "instalacao-de-aquecedor",
+    title: "Instalação de Aquecedor",
+    short: "Execução conforme normas ABNT com teste de estanqueidade.",
+    desc: "Instalação técnica completa: tubulação, exaustão, regulagem e teste de segurança em padrão de engenharia.",
+    benefits: ["Padrão ABNT NBR 13103", "Teste de estanqueidade documentado", "Exaustão balanceada", "Garantia de execução"],
+    process: ["Vistoria técnica", "Projeto de instalação", "Execução em até 1 dia", "Teste e entrega documentada"],
+    msg: "Olá, gostaria de solicitar instalação de aquecedor.",
+  },
+  {
+    slug: "manutencao-preventiva",
+    title: "Manutenção Preventiva",
+    short: "Limpeza profunda e inspeção para máxima durabilidade.",
+    desc: "Manutenção anual recomendada que dobra a vida útil do equipamento e elimina riscos de falha.",
+    benefits: ["Limpeza interna profunda", "Inspeção de combustão", "Verificação de segurança", "Relatório técnico"],
+    process: ["Agendamento", "Visita técnica", "Limpeza e ajustes", "Relatório e garantia"],
+    msg: "Olá, gostaria de solicitar manutenção preventiva do aquecedor.",
+  },
+  {
+    slug: "revisao-tecnica",
+    title: "Revisão Técnica",
+    short: "Diagnóstico completo de eficiência e segurança.",
+    desc: "Avaliação detalhada do funcionamento do aquecedor com laudo técnico e recomendações.",
+    benefits: ["Análise de eficiência", "Verificação de pressões", "Laudo técnico assinado", "Recomendações personalizadas"],
+    process: ["Inspeção visual", "Testes técnicos", "Diagnóstico", "Laudo e plano de ação"],
+    msg: "Olá, gostaria de agendar uma revisão técnica.",
+  },
+  {
+    slug: "conversao-de-cooktop",
+    title: "Conversão de Cooktop",
+    short: "Adaptação segura entre GLP e Gás Natural.",
+    desc: "Troca de injetores, calibragem de chama e teste de segurança para qualquer marca de cooktop.",
+    benefits: ["Injetores originais", "Calibragem precisa", "Teste de vazamento", "Garantia do serviço"],
+    process: ["Identificação do modelo", "Aquisição dos injetores", "Conversão técnica", "Teste e entrega"],
+    msg: "Olá, gostaria de solicitar conversão de cooktop.",
+  },
+  {
+    slug: "conversao-de-fogao",
+    title: "Conversão de Fogão",
+    short: "Ajuste técnico de queimadores e injetores.",
+    desc: "Conversão completa de fogões domésticos ou profissionais entre GLP e Gás Natural.",
+    benefits: ["Atendemos todas as marcas", "Peças originais", "Regulagem profissional", "Segurança certificada"],
+    process: ["Diagnóstico", "Substituição de injetores", "Calibragem", "Teste final"],
+    msg: "Olá, gostaria de solicitar conversão de fogão.",
+  },
+  {
+    slug: "conversao-de-forno",
+    title: "Conversão de Forno",
+    short: "Performance térmica otimizada e calibrada.",
+    desc: "Conversão de fornos a gás com calibragem térmica precisa para uso doméstico ou comercial.",
+    benefits: ["Curva térmica calibrada", "Eficiência otimizada", "Segurança garantida", "Atendimento rápido"],
+    process: ["Análise técnica", "Conversão de injetores", "Calibragem térmica", "Teste documentado"],
+    msg: "Olá, gostaria de solicitar conversão de forno.",
+  },
+  {
+    slug: "rede-de-gas",
+    title: "Rede de Gás",
+    short: "Projetos e execução de tubulação residencial e comercial.",
+    desc: "Projeto e execução de rede de gás canalizado em cobre, aço ou multicamada — padrão ABNT.",
+    benefits: ["Projeto técnico assinado", "Execução em padrão ABNT", "Teste de estanqueidade", "Documentação completa"],
+    process: ["Projeto técnico", "Aprovação", "Execução com equipe própria", "Teste e laudo"],
+    msg: "Olá, gostaria de solicitar instalação de rede de gás.",
+  },
+  {
+    slug: "aquecimento-solar",
+    title: "Aquecimento Solar",
+    short: "Energia limpa e economia sustentável o ano todo.",
+    desc: "Sistema completo de aquecimento solar térmico — boilers premium e instalação especializada.",
+    benefits: ["Economia de até 70% na conta", "Boilers de alto rendimento", "Apoio elétrico ou gás", "Vida útil 20+ anos"],
+    process: ["Dimensionamento técnico", "Projeto solar", "Instalação completa", "Comissionamento"],
+    msg: "Olá, gostaria de solicitar orçamento para aquecimento solar.",
+  },
+  {
+    slug: "aquecimento-de-piscina",
+    title: "Aquecimento de Piscina",
+    short: "Trocadores de calor e caldeiras de alta eficiência.",
+    desc: "Soluções de aquecimento para piscinas residenciais e comerciais — solar, gás ou trocador.",
+    benefits: ["Trocadores de calor premium", "Caldeiras de alta eficiência", "Aquecimento o ano todo", "Manutenção facilitada"],
+    process: ["Cálculo térmico da piscina", "Indicação do sistema ideal", "Instalação", "Operação assistida"],
+    msg: "Olá, gostaria de solicitar orçamento para aquecimento de piscina.",
+  },
+];
+
+export const cities = [
+  { name: "Campinas", slug: "campinas", desc: "Sede da CCS. Atendimento ágil em todos os bairros, com equipe técnica dedicada e estoque local de equipamentos premium." },
+  { name: "Valinhos", slug: "valinhos", desc: "Atendimento residencial de alto padrão em Valinhos, com foco em condomínios e residências exclusivas." },
+  { name: "Vinhedo", slug: "vinhedo", desc: "Equipe especializada em projetos premium em Vinhedo, atendendo condomínios fechados e residências de luxo." },
+  { name: "Paulínia", slug: "paulinia", desc: "Soluções residenciais e comerciais em Paulínia, incluindo redes de gás canalizado e aquecimento solar." },
+  { name: "Hortolândia", slug: "hortolandia", desc: "Instalação, manutenção e conversão de equipamentos a gás em Hortolândia, com equipe técnica certificada." },
+  { name: "Sumaré", slug: "sumare", desc: "Atendimento técnico em Sumaré para residências, comércios e condomínios, com agilidade comprovada." },
+  { name: "Indaiatuba", slug: "indaiatuba", desc: "Projetos completos em Indaiatuba: aquecedores, rede de gás, conversão de cooktop e aquecimento solar." },
+  { name: "Americana", slug: "americana", desc: "Engenharia térmica em Americana — instalações, manutenção preventiva e revisão técnica completa." },
+  { name: "Nova Odessa", slug: "nova-odessa", desc: "Atendimento profissional em Nova Odessa para sistemas de aquecimento e gás residencial." },
+  { name: "Santa Bárbara d'Oeste", slug: "santa-barbara", desc: "Soluções premium em Santa Bárbara d'Oeste com equipe técnica dedicada e padrão de execução elevado." },
+];
+
+export const posts = [
+  {
+    slug: "como-escolher-aquecedor-ideal",
+    title: "Como escolher o aquecedor ideal para sua casa",
+    excerpt: "Capacidade, tipo de gás, número de pontos e exaustão: o guia técnico definitivo.",
+    read: "6 min",
+    body: [
+      "A escolha do aquecedor correto começa pelo dimensionamento. O cálculo considera o número de pontos de uso simultâneo, a vazão de água quente desejada e a temperatura de entrada da rede.",
+      "Aquecedores de passagem são medidos em litros por minuto (L/min). Um banho confortável demanda em média 12 L/min — em uma casa com dois banheiros simultâneos, o ideal é a partir de 22 L/min.",
+      "O tipo de gás (GLP ou GN) influencia o injetor e a curva de chama. A CCS faz o dimensionamento técnico gratuito antes da instalação, garantindo conforto sem desperdício.",
+    ],
+  },
+  {
+    slug: "quando-fazer-manutencao",
+    title: "Quando fazer manutenção no aquecedor",
+    excerpt: "Sinais técnicos de que seu aquecedor precisa de atenção imediata.",
+    read: "4 min",
+    body: [
+      "A recomendação técnica é manutenção anual preventiva. A combustão acumula resíduos que reduzem eficiência em até 30% e podem comprometer a segurança.",
+      "Sinais de alerta: chama amarelada, ruído excessivo, água com temperatura instável e cheiro de gás. Em qualquer um desses casos, suspenda o uso e chame um técnico.",
+      "A manutenção preventiva inclui limpeza interna, calibragem, verificação da exaustão e teste de estanqueidade — protocolo completo da CCS.",
+    ],
+  },
+  {
+    slug: "vantagens-aquecimento-solar",
+    title: "Vantagens do aquecimento solar térmico",
+    excerpt: "Economia, sustentabilidade e durabilidade do sistema solar premium.",
+    read: "5 min",
+    body: [
+      "O aquecimento solar térmico pode reduzir até 70% da conta de energia ou gás destinada ao aquecimento de água. O retorno do investimento ocorre em 3 a 5 anos, em média.",
+      "Boilers de alta eficiência têm vida útil acima de 20 anos. O sistema funciona o ano todo com apoio elétrico ou a gás nos dias de baixa insolação.",
+      "A CCS executa o dimensionamento técnico considerando consumo, orientação solar e arquitetura — fundamental para o desempenho real do sistema.",
+    ],
+  },
+  {
+    slug: "conversao-fogao-para-gas",
+    title: "Conversão de fogão para gás natural",
+    excerpt: "Como funciona a conversão segura entre GLP e GN.",
+    read: "3 min",
+    body: [
+      "A conversão consiste na troca dos injetores e na recalibragem da chama, considerando a diferença de pressão e poder calorífico entre os gases.",
+      "O serviço é técnico e exige peças originais — improviso compromete a segurança e anula a garantia do equipamento.",
+      "A CCS executa conversões em todas as marcas, com teste de vazamento documentado e ajuste fino de chama.",
+    ],
+  },
+  {
+    slug: "como-funciona-rede-de-gas",
+    title: "Como funciona a rede de gás canalizado",
+    excerpt: "Projeto, materiais e execução padrão ABNT.",
+    read: "5 min",
+    body: [
+      "A rede de gás canalizado leva o GN ou GLP da fonte até cada ponto de uso (cooktop, aquecedor, lareira). O projeto considera vazão, pressão e segurança.",
+      "Os materiais homologados são cobre, aço carbono e multicamada PE-AL-PE — cada um com aplicação específica conforme a NBR 15526 / NBR 13103.",
+      "A CCS entrega rede de gás com projeto técnico assinado, teste de estanqueidade e documentação para regularização junto à concessionária.",
+    ],
+  },
+  {
+    slug: "beneficios-aquecimento-piscina",
+    title: "Benefícios do aquecimento de piscina",
+    excerpt: "Sistemas térmicos para usar a piscina o ano todo.",
+    read: "4 min",
+    body: [
+      "Aquecer a piscina amplia o uso para 12 meses por ano. Os principais sistemas são solar, trocador de calor (bomba) e caldeira a gás.",
+      "A escolha depende do volume da piscina, temperatura desejada, frequência de uso e disponibilidade de espaço técnico.",
+      "A CCS faz o cálculo térmico completo e indica o sistema com melhor custo-benefício para cada projeto.",
+    ],
+  },
+];
